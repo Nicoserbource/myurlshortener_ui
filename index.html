@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>My URL shortener</title>
+    <link href="http://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" type="text/css">
+    <link href="styles/style.css" rel="stylesheet" type="text/css">
+  </head>
+  <body>
+    <h1>My URL shortener</h1>
+    
+    <form action="/my-url-shortener" method="post">
+      <ul>
+        <li>
+          <label for="long_url">Enter your URL here :</label>
+          <input type="url" id="long_url" name="long_url" />
+        </li>
+        <div class="button">
+          <button type="button" onclick="createShortUrl()">Shorten URL</button>
+        </div>
+        <li>
+          <label for="short_url">Your short URL :</label>
+          <output type="text" id="short_url" name="short_url"></output>
+        </li>
+      </ul>
+    </form>
+
+    <script src="scripts/main.js"></script>
+  </body>
+</html>
